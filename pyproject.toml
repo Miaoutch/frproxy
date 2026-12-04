@@ -1,0 +1,32 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "frproxy"
+dynamic = ["version"]
+description = "Official Python client for the frproxy.com proxy API: rotate the IP, restart the line, read SMS, set the OS fingerprint."
+readme = "README.md"
+requires-python = ">=3.9"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "Lor" }]
+keywords = ["proxy", "mobile proxy", "4G", "ip rotation", "frproxy"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "Programming Language :: Python :: 3",
+    "Topic :: Internet :: Proxy Servers",
+    "Typing :: Typed",
+]
+dependencies = []
+
+[project.urls]
+Homepage = "https://frproxy.com"
+Documentation = "https://frproxy.com/api-documentation"
+
+[tool.setuptools.dynamic]
+version = { attr = "frproxy.__version__" }
+
+[tool.setuptools.package-data]
+frproxy = ["py.typed"]
