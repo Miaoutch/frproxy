@@ -24,6 +24,8 @@ dependencies = []
 [project.urls]
 Homepage = "https://frproxy.com"
 Documentation = "https://frproxy.com/api-documentation"
+Source = "https://github.com/Miaoutch/frproxy"
+Issues = "https://github.com/Miaoutch/frproxy/issues"
 
 [tool.setuptools.dynamic]
 version = { attr = "frproxy.__version__" }

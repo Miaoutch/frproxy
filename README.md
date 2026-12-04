@@ -11,8 +11,10 @@ No dependency: standard library only. Python 3.9 or later.
 ## Installation
 
 ```bash
-pip install frproxy
+pip install git+https://github.com/Miaoutch/frproxy
 ```
+
+A release on PyPI under the name `frproxy` is on its way.
 
 ## Quick start
 
